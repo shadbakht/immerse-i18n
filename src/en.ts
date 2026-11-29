@@ -526,6 +526,8 @@ export const en = {
   'reader.underMinuteLeftInChapter': 'Less than a minute left in chapter',
   'reader.underMinuteLeftInBook': 'Less than a minute left in book',
   'reader.durationMinutes': '{{minutes}} min',
+  // Reader scrubber bubble: which chapter of how many ("5 of 21").
+  'reader.scrubChapterOf': '{{n}} of {{total}}',
   'reader.durationHours': '{{hours}} h',
   'reader.durationHoursMinutes': '{{hours}} h {{minutes}} min',
   'reader.findClose': 'Close find',

@@ -500,6 +500,8 @@ export const es: LocaleTable = {
   'reader.underMinuteLeftInChapter': 'Menos de un minuto para terminar el capítulo',
   'reader.underMinuteLeftInBook': 'Menos de un minuto para terminar el libro',
   'reader.durationMinutes': '{{minutes}} min',
+  // Reader scrubber bubble: which chapter of how many ("5 of 21").
+  'reader.scrubChapterOf': '{{n}} de {{total}}',
   'reader.durationHours': '{{hours}} h',
   'reader.durationHoursMinutes': '{{hours}} h {{minutes}} min',
   'reader.findClose': 'Cerrar búsqueda',

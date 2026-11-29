@@ -501,6 +501,8 @@ export const zh: LocaleTable = {
   'reader.underMinuteLeftInChapter': '本章剩余不到 1 分钟',
   'reader.underMinuteLeftInBook': '本书剩余不到 1 分钟',
   'reader.durationMinutes': '{{minutes}} 分钟',
+  // Reader scrubber bubble: which chapter of how many ("5 of 21").
+  'reader.scrubChapterOf': '第 {{n}} / {{total}}',
   'reader.durationHours': '{{hours}} 小时',
   'reader.durationHoursMinutes': '{{hours}} 小时 {{minutes}} 分钟',
   'reader.findClose': '关闭查找',

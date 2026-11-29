@@ -510,6 +510,8 @@ export const fa: LocaleTable = {
   'reader.underMinuteLeftInChapter': 'کمتر از یک دقیقه تا پایان فصل',
   'reader.underMinuteLeftInBook': 'کمتر از یک دقیقه تا پایان کتاب',
   'reader.durationMinutes': '{{minutes}} دقیقه',
+  // Reader scrubber bubble: which chapter of how many ("5 of 21").
+  'reader.scrubChapterOf': '{{n}} از {{total}}',
   'reader.durationHours': '{{hours}} ساعت',
   'reader.durationHoursMinutes': '{{hours}} ساعت و {{minutes}} دقیقه',
   'reader.findClose': 'بستن جستجو',

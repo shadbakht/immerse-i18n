@@ -523,6 +523,8 @@ export const ru: LocaleTable = {
   'reader.underMinuteLeftInChapter': 'До конца главы меньше минуты',
   'reader.underMinuteLeftInBook': 'До конца книги меньше минуты',
   'reader.durationMinutes': '{{minutes}} мин',
+  // Reader scrubber bubble: which chapter of how many ("5 of 21").
+  'reader.scrubChapterOf': '{{n}} из {{total}}',
   'reader.durationHours': '{{hours}} ч',
   'reader.durationHoursMinutes': '{{hours}} ч {{minutes}} мин',
   'reader.findClose': 'Закрыть поиск',

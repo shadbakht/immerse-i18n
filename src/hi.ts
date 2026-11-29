@@ -475,6 +475,8 @@ export const hi: LocaleTable = {
   'reader.underMinuteLeftInChapter': "अध्याय में एक मिनट से कम बाकी",
   'reader.underMinuteLeftInBook': "पुस्तक में एक मिनट से कम बाकी",
   'reader.durationMinutes': "{{minutes}} मिनट",
+  // Reader scrubber bubble: which chapter of how many ("5 of 21").
+  'reader.scrubChapterOf': '{{total}} में से {{n}}',
   'reader.durationHours': "{{hours}} घंटे",
   'reader.durationHoursMinutes': "{{hours}} घंटे {{minutes}} मिनट",
   'reader.findClose': "खोज बंद करें",

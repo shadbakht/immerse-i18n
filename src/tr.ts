@@ -503,6 +503,8 @@ export const tr: LocaleTable = {
   'reader.underMinuteLeftInChapter': 'Bölümün bitmesine bir dakikadan az kaldı',
   'reader.underMinuteLeftInBook': 'Kitabın bitmesine bir dakikadan az kaldı',
   'reader.durationMinutes': '{{minutes}} dk',
+  // Reader scrubber bubble: which chapter of how many ("5 of 21").
+  'reader.scrubChapterOf': '{{n}} / {{total}}',
   'reader.durationHours': '{{hours}} sa',
   'reader.durationHoursMinutes': '{{hours}} sa {{minutes}} dk',
   'reader.findClose': 'Aramayı kapat',
