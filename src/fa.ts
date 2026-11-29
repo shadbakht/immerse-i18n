@@ -825,6 +825,8 @@ export const fa: LocaleTable = {
   'tags.swipeHint': 'برای عمومی یا خصوصی کردن گزیده، آن را به راست بکشید.',
   'tags.swipePublishHint': 'با کشیدن به راست، این گزیده را برای همهٔ کاربران Immerse قابل دیدن کنید.',
   'xrefs.swipePublishHint': 'با کشیدن به راست، این ارجاع را برای همهٔ کاربران Immerse قابل دیدن کنید.',
+  'tags.menuPublishHint': 'برای اینکه همهٔ کاربران Immerse این گزیده را ببینند، از این منو «{{action}}» را انتخاب کنید.',
+  'xrefs.menuPublishHint': 'برای اینکه همهٔ کاربران Immerse این ارجاع را ببینند، از این منو «{{action}}» را انتخاب کنید.',
   'discover.publishHint': 'برای انتشار گزیده در اینجا، در صفحهٔ گزیده‌ها آن را به راست بکشید.',
   'reminders.notificationsOff':
     'اعلان‌ها برای Immerse خاموش است، بنابراین یادآورها نمی‌توانند فرستاده شوند. '

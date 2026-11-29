@@ -770,6 +770,8 @@ export const pt: LocaleTable = {
   'tags.swipeHint': "Deslize para a direita numa compilação para torná-la pública ou privada.",
   'tags.swipePublishHint': "Deslize para a direita para que todos os usuários do Immerse possam ver esta compilação.",
   'xrefs.swipePublishHint': "Deslize para a direita para que todos os usuários do Immerse possam ver esta referência cruzada.",
+  'tags.menuPublishHint': "Escolha “{{action}}” neste menu para que todos os usuários do Immerse possam ver esta compilação.",
+  'xrefs.menuPublishHint': "Escolha “{{action}}” neste menu para que todos os usuários do Immerse possam ver esta referência cruzada.",
   'discover.publishHint': "Deslize para a direita numa compilação na tela Compilações para publicá-la aqui.",
   'reminders.notificationsOff': "As notificações do Immerse estão desativadas, então os lembretes não podem ser entregues. Ative-as nos ajustes do dispositivo.",
   'plan.continueJourney': "Continue sua jornada de leitura",

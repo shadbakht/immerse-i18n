@@ -827,6 +827,8 @@ export const es: LocaleTable = {
   'tags.swipeHint': 'Desliza una compilación a la derecha para hacerla pública o privada.',
   'tags.swipePublishHint': 'Desliza a la derecha para que todos los usuarios de Immerse puedan ver esta compilación.',
   'xrefs.swipePublishHint': 'Desliza a la derecha para que todos los usuarios de Immerse puedan ver esta remisión.',
+  'tags.menuPublishHint': 'Elige «{{action}}» en este menú para que todos los usuarios de Immerse puedan ver esta compilación.',
+  'xrefs.menuPublishHint': 'Elige «{{action}}» en este menú para que todos los usuarios de Immerse puedan ver esta remisión.',
   'discover.publishHint':
     'Desliza a la derecha sobre una compilación en tu pantalla de Compilaciones para publicarla aquí.',
   'reminders.notificationsOff':

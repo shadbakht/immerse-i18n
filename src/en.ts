@@ -888,6 +888,8 @@ export const en = {
   'tags.swipeHint': 'Swipe right on a Compilation to make it public or private.',
   'tags.swipePublishHint': 'Swipe right to make this Compilation available to all Immerse users to see.',
   'xrefs.swipePublishHint': 'Swipe right to make this X-Ref available to all Immerse users to see.',
+  'tags.menuPublishHint': 'Choose “{{action}}” from this menu to make this Compilation available to all Immerse users to see.',
+  'xrefs.menuPublishHint': 'Choose “{{action}}” from this menu to make this X-Ref available to all Immerse users to see.',
   'discover.publishHint': 'Swipe right on a compilation in your Compilations screen to publish it here.',
   'reminders.notificationsOff':
     'Notifications are turned off for Immerse, so reminders can’t be delivered. '

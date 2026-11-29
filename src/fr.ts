@@ -835,6 +835,8 @@ export const fr: LocaleTable = {
   'tags.swipeHint': 'Faites glisser une compilation vers la droite pour la rendre publique ou privée.',
   'tags.swipePublishHint': 'Faites glisser vers la droite pour que tous les utilisateurs d\'Immerse puissent voir cette compilation.',
   'xrefs.swipePublishHint': 'Faites glisser vers la droite pour que tous les utilisateurs d\'Immerse puissent voir ce renvoi.',
+  'tags.menuPublishHint': 'Choisissez « {{action}} » dans ce menu pour que tous les utilisateurs d\'Immerse puissent voir cette compilation.',
+  'xrefs.menuPublishHint': 'Choisissez « {{action}} » dans ce menu pour que tous les utilisateurs d\'Immerse puissent voir ce renvoi.',
   'discover.publishHint': 'Faites glisser une compilation vers la droite dans votre écran Compilations pour la publier ici.',
   'reminders.notificationsOff':
     'Les notifications sont désactivées pour Immerse, les rappels ne peuvent donc pas être délivrés. '

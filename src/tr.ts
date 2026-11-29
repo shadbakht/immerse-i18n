@@ -821,6 +821,8 @@ export const tr: LocaleTable = {
   'tags.swipeHint': 'Bir derlemeyi herkese açık ya da gizli yapmak için sağa kaydırın.',
   'tags.swipePublishHint': 'Bu derlemeyi tüm Immerse kullanıcılarının görebilmesi için sağa kaydırın.',
   'xrefs.swipePublishHint': 'Bu referansı tüm Immerse kullanıcılarının görebilmesi için sağa kaydırın.',
+  'tags.menuPublishHint': 'Bu derlemeyi tüm Immerse kullanıcılarının görebilmesi için bu menüden “{{action}}” seçeneğini seçin.',
+  'xrefs.menuPublishHint': 'Bu referansı tüm Immerse kullanıcılarının görebilmesi için bu menüden “{{action}}” seçeneğini seçin.',
   'discover.publishHint': 'Burada yayınlamak için Derlemeler ekranında bir derlemeyi sağa kaydırın.',
   'reminders.notificationsOff':
     'Immerse için bildirimler kapalı olduğundan hatırlatıcılar iletilemiyor. '
