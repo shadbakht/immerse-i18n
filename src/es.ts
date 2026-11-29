@@ -825,6 +825,8 @@ export const es: LocaleTable = {
   'tags.couldNotRemoveSelection': 'No se pudo quitar la selección',
   'tags.reorderHint': 'Arrastra el asa para reordenar · usa los botones de sangría para cambiar el nivel · toca una compilación para reordenar sus citas.',
   'tags.swipeHint': 'Desliza una compilación a la derecha para hacerla pública o privada.',
+  'tags.swipePublishHint': 'Desliza a la derecha para que todos los usuarios de Immerse puedan ver esta compilación.',
+  'xrefs.swipePublishHint': 'Desliza a la derecha para que todos los usuarios de Immerse puedan ver esta remisión.',
   'discover.publishHint':
     'Desliza a la derecha sobre una compilación en tu pantalla de Compilaciones para publicarla aquí.',
   'reminders.notificationsOff':

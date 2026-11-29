@@ -768,6 +768,8 @@ export const pt: LocaleTable = {
   'tags.couldNotRemoveSelection': "Não foi possível remover a seleção",
   'tags.reorderHint': "Arraste a alça para reordenar · use os botões de recuo para mudar o aninhamento · toque numa compilação para reordenar suas citações.",
   'tags.swipeHint': "Deslize para a direita numa compilação para torná-la pública ou privada.",
+  'tags.swipePublishHint': "Deslize para a direita para que todos os usuários do Immerse possam ver esta compilação.",
+  'xrefs.swipePublishHint': "Deslize para a direita para que todos os usuários do Immerse possam ver esta referência cruzada.",
   'discover.publishHint': "Deslize para a direita numa compilação na tela Compilações para publicá-la aqui.",
   'reminders.notificationsOff': "As notificações do Immerse estão desativadas, então os lembretes não podem ser entregues. Ative-as nos ajustes do dispositivo.",
   'plan.continueJourney': "Continue sua jornada de leitura",

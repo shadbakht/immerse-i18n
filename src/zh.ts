@@ -817,6 +817,8 @@ export const zh: LocaleTable = {
   'tags.couldNotRemoveSelection': '无法移除该选段',
   'tags.reorderHint': '拖动手柄可调整顺序 · 使用缩进按钮可更改层级 · 点按汇编可调整其引文顺序。',
   'tags.swipeHint': '向右滑动汇编即可设为公开或私密。',
+  'tags.swipePublishHint': '向右滑动，即可让所有 Immerse 用户看到此汇编。',
+  'xrefs.swipePublishHint': '向右滑动，即可让所有 Immerse 用户看到此引用。',
   'discover.publishHint': '在「汇编」页面向右滑动某个汇编，即可发布到这里。',
   'reminders.notificationsOff':
     'Immerse 的通知已关闭，因此无法送达提醒。'
