@@ -876,6 +876,9 @@ export const ru: LocaleTable = {
   'xrefs.swipePublishHint': 'Проведите вправо, чтобы эту ссылку могли видеть все пользователи Immerse.',
   'tags.menuPublishHint': 'Выберите в этом меню: {{action}} — и эту подборку смогут видеть все пользователи Immerse.',
   'xrefs.menuPublishHint': 'Выберите в этом меню: {{action}} — и эту ссылку смогут видеть все пользователи Immerse.',
+  // Labels under the swipe-right globe / lock (mobile Compilations + X-Refs).
+  'share.swipePublish': 'Публично',
+  'share.swipePrivate': 'Лично',
   'discover.publishHint': 'Проведите по подборке вправо на экране «Подборки», чтобы опубликовать её здесь.',
   'reminders.notificationsOff':
     'Уведомления для Immerse отключены, поэтому напоминания не смогут прийти. '

@@ -963,6 +963,9 @@ export const ar: LocaleTable = {
   'xrefs.swipePublishHint': 'اسحب إلى اليمين ليتمكّن جميع مستخدمي Immerse من رؤية هذه الإحالة.',
   'tags.menuPublishHint': 'اختر «{{action}}» من هذه القائمة ليتمكّن جميع مستخدمي Immerse من رؤية هذه المجموعة.',
   'xrefs.menuPublishHint': 'اختر «{{action}}» من هذه القائمة ليتمكّن جميع مستخدمي Immerse من رؤية هذه الإحالة.',
+  // Labels under the swipe-right globe / lock (mobile Compilations + X-Refs).
+  'share.swipePublish': 'نشر',
+  'share.swipePrivate': 'خاص',
   'discover.publishHint': 'اسحب مجموعة إلى اليمين في شاشة المجموعات لنشرها هنا.',
   'reminders.notificationsOff':
     'الإشعارات مُعطَّلة لتطبيق Immerse، لذا لا يمكن تسليم التذكيرات. '

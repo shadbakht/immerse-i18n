@@ -771,6 +771,9 @@ export const hi: LocaleTable = {
   'xrefs.swipePublishHint': "इस संदर्भ को Immerse के सभी उपयोगकर्ताओं को दिखाने के लिए दाईं ओर स्वाइप करें।",
   'tags.menuPublishHint': "इस संकलन को Immerse के सभी उपयोगकर्ताओं को दिखाने के लिए इस मेनू में “{{action}}” चुनें।",
   'xrefs.menuPublishHint': "इस संदर्भ को Immerse के सभी उपयोगकर्ताओं को दिखाने के लिए इस मेनू में “{{action}}” चुनें।",
+  // Labels under the swipe-right globe / lock (mobile Compilations + X-Refs).
+  'share.swipePublish': "प्रकाशित",
+  'share.swipePrivate': "निजी",
   'discover.publishHint': "किसी संकलन को यहाँ प्रकाशित करने के लिए संकलन स्क्रीन में उस पर दाईं ओर स्वाइप करें।",
   'reminders.notificationsOff': "Immerse की सूचनाएँ बंद हैं, इसलिए अनुस्मारक नहीं पहुँच सकते। इन्हें अपने डिवाइस की सेटिंग्स में चालू करें।",
   'plan.continueJourney': "अपनी पठन-यात्रा जारी रखें",

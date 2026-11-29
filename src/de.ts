@@ -846,6 +846,9 @@ export const de: LocaleTable = {
   'xrefs.swipePublishHint': 'Wischen Sie nach rechts, damit alle Immerse-Nutzer diesen Querverweis sehen können.',
   'tags.menuPublishHint': 'Wählen Sie in diesem Menü „{{action}}“, damit alle Immerse-Nutzer diese Zusammenstellung sehen können.',
   'xrefs.menuPublishHint': 'Wählen Sie in diesem Menü „{{action}}“, damit alle Immerse-Nutzer diesen Querverweis sehen können.',
+  // Labels under the swipe-right globe / lock (mobile Compilations + X-Refs).
+  'share.swipePublish': 'Öffentlich',
+  'share.swipePrivate': 'Privat',
   'discover.publishHint': 'Wischen Sie im Bildschirm „Zusammenstellungen“ auf einer Zusammenstellung nach rechts, um sie hier zu veröffentlichen.',
   'reminders.notificationsOff':
     'Benachrichtigungen für Immerse sind ausgeschaltet, daher können keine Erinnerungen zugestellt werden. '

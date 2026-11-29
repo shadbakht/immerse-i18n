@@ -821,6 +821,9 @@ export const zh: LocaleTable = {
   'xrefs.swipePublishHint': '向右滑动，即可让所有 Immerse 用户看到此引用。',
   'tags.menuPublishHint': '在此菜单中选择“{{action}}”，即可让所有 Immerse 用户看到此汇编。',
   'xrefs.menuPublishHint': '在此菜单中选择“{{action}}”，即可让所有 Immerse 用户看到此引用。',
+  // Labels under the swipe-right globe / lock (mobile Compilations + X-Refs).
+  'share.swipePublish': '发布',
+  'share.swipePrivate': '私密',
   'discover.publishHint': '在「汇编」页面向右滑动某个汇编，即可发布到这里。',
   'reminders.notificationsOff':
     'Immerse 的通知已关闭，因此无法送达提醒。'

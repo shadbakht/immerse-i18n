@@ -823,6 +823,9 @@ export const tr: LocaleTable = {
   'xrefs.swipePublishHint': 'Bu referansı tüm Immerse kullanıcılarının görebilmesi için sağa kaydırın.',
   'tags.menuPublishHint': 'Bu derlemeyi tüm Immerse kullanıcılarının görebilmesi için bu menüden “{{action}}” seçeneğini seçin.',
   'xrefs.menuPublishHint': 'Bu referansı tüm Immerse kullanıcılarının görebilmesi için bu menüden “{{action}}” seçeneğini seçin.',
+  // Labels under the swipe-right globe / lock (mobile Compilations + X-Refs).
+  'share.swipePublish': 'Yayınla',
+  'share.swipePrivate': 'Gizli',
   'discover.publishHint': 'Burada yayınlamak için Derlemeler ekranında bir derlemeyi sağa kaydırın.',
   'reminders.notificationsOff':
     'Immerse için bildirimler kapalı olduğundan hatırlatıcılar iletilemiyor. '
