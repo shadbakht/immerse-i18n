@@ -315,6 +315,8 @@ export const ru: LocaleTable = {
   'auth.invalidUsernameBody': 'Имя пользователя должно содержать от 3 до 20 символов: только буквы, цифры и подчёркивания.',
   'auth.usernameTaken': 'Имя занято',
   'auth.usernameTakenBody': 'Выберите другое имя пользователя.',
+  'auth.emailExists': "Аккаунт уже существует",
+  'auth.emailExistsBody': "Для этой почты уже есть аккаунт. Нажмите «Войти». Если вы создали его через Google или Apple, используйте эту кнопку.",
   'auth.checkUsername': 'Проверка имени',
   'auth.checkUsernameBody': 'Дождитесь окончания проверки имени пользователя.',
   'auth.enterCode': 'Введите код',

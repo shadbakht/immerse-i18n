@@ -308,6 +308,8 @@ export const fa: LocaleTable = {
   'auth.invalidUsernameBody': 'نام کاربری باید ۳ تا ۲۰ نویسه باشد: فقط حروف، ارقام و زیرخط.',
   'auth.usernameTaken': 'نام کاربری گرفته‌شده',
   'auth.usernameTakenBody': 'لطفاً نام کاربری دیگری انتخاب کنید.',
+  'auth.emailExists': "حساب از قبل وجود دارد",
+  'auth.emailExistsBody': "این ایمیل از قبل حساب دارد. به‌جای آن «ورود» را بزنید. اگر آن را با Google یا Apple ساخته‌اید، از همان دکمه استفاده کنید.",
   'auth.checkUsername': 'بررسی نام کاربری',
   'auth.checkUsernameBody': 'لطفاً تا پایان بررسی نام کاربری صبر کنید.',
   'auth.enterCode': 'کد خود را وارد کنید',

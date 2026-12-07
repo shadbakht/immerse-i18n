@@ -301,6 +301,8 @@ export const tr: LocaleTable = {
   'auth.invalidUsernameBody': 'Kullanıcı adı 3–20 karakter olmalı: yalnızca harf, rakam ve alt çizgi.',
   'auth.usernameTaken': 'Kullanıcı adı alınmış',
   'auth.usernameTakenBody': 'Lütfen başka bir kullanıcı adı seçin.',
+  'auth.emailExists': "Hesap zaten var",
+  'auth.emailExistsBody': "Bu e-posta adresinin zaten bir hesabı var. Bunun yerine \"Giriş Yap\"a dokunun. Hesabı Google veya Apple ile oluşturduysanız o düğmeyi kullanın.",
   'auth.checkUsername': 'Kullanıcı adı denetleniyor',
   'auth.checkUsernameBody': 'Lütfen kullanıcı adı doğrulamasının bitmesini bekleyin.',
   'auth.enterCode': 'Kodunuzu girin',

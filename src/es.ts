@@ -296,6 +296,8 @@ export const es: LocaleTable = {
   'auth.invalidUsernameBody': 'El nombre de usuario debe tener de 3 a 20 caracteres: solo letras, números y guiones bajos.',
   'auth.usernameTaken': 'Nombre de usuario en uso',
   'auth.usernameTakenBody': 'Elige un nombre de usuario diferente.',
+  'auth.emailExists': "La cuenta ya existe",
+  'auth.emailExistsBody': "Este correo ya tiene una cuenta. Toca «Iniciar sesión». Si la creaste con Google o Apple, usa ese botón.",
   'auth.checkUsername': 'Verifica el nombre de usuario',
   'auth.checkUsernameBody': 'Espera a que termine la validación del nombre de usuario.',
   'auth.enterCode': 'Introduce tu código',

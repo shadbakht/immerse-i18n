@@ -299,6 +299,8 @@ export const zh: LocaleTable = {
   'auth.invalidUsernameBody': '用户名须为 3–20 个字符，只能包含字母、数字和下划线。',
   'auth.usernameTaken': '用户名已被占用',
   'auth.usernameTakenBody': '请换一个用户名。',
+  'auth.emailExists': "账户已存在",
+  'auth.emailExistsBody': "此邮箱已有账户。请点按“登录”。如果你是用 Google 或 Apple 创建的，请使用对应按钮。",
   'auth.checkUsername': '正在检查用户名',
   'auth.checkUsernameBody': '请等待用户名校验完成。',
   'auth.enterCode': '输入验证码',

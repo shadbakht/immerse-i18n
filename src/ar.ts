@@ -352,6 +352,8 @@ export const ar: LocaleTable = {
   'auth.invalidUsernameBody': 'يجب أن يتكوَّن اسم المستخدم من 3–20 حرفًا: أحرف وأرقام وشرطات سفلية فقط.',
   'auth.usernameTaken': 'اسم المستخدم مستخدَم',
   'auth.usernameTakenBody': 'يُرجى اختيار اسم مستخدم مختلف.',
+  'auth.emailExists': "الحساب موجود بالفعل",
+  'auth.emailExistsBody': "هذا البريد الإلكتروني لديه حساب بالفعل. اضغط على «تسجيل الدخول» بدلاً من ذلك. إذا أنشأته باستخدام Google أو Apple، فاستخدم ذلك الزر.",
   'auth.checkUsername': 'التحقق من اسم المستخدم',
   'auth.checkUsernameBody': 'يُرجى الانتظار حتى يكتمل التحقق من اسم المستخدم.',
   'auth.enterCode': 'أدخِل رمزك',

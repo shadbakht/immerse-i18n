@@ -316,6 +316,8 @@ export const de: LocaleTable = {
   'auth.invalidUsernameBody': 'Der Benutzername muss 3–20 Zeichen lang sein: nur Buchstaben, Zahlen und Unterstriche.',
   'auth.usernameTaken': 'Benutzername vergeben',
   'auth.usernameTakenBody': 'Bitte wählen Sie einen anderen Benutzernamen.',
+  'auth.emailExists': "Konto existiert bereits",
+  'auth.emailExistsBody': "Für diese E-Mail-Adresse gibt es bereits ein Konto. Tippen Sie stattdessen auf „Anmelden“. Wenn Sie es mit Google oder Apple erstellt haben, verwenden Sie diese Schaltfläche.",
   'auth.checkUsername': 'Benutzername prüfen',
   'auth.checkUsernameBody': 'Bitte warten Sie, bis die Benutzernamenprüfung abgeschlossen ist.',
   'auth.enterCode': 'Code eingeben',

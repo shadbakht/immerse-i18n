@@ -311,6 +311,8 @@ export const en = {
   'auth.invalidUsernameBody': 'Username must be 3–20 characters: letters, numbers, underscores only.',
   'auth.usernameTaken': 'Username taken',
   'auth.usernameTakenBody': 'Please choose a different username.',
+  'auth.emailExists': "Account already exists",
+  'auth.emailExistsBody': "This email already has an account. Tap Log In instead. If you created it with Google or Apple, use that button.",
   'auth.checkUsername': 'Check username',
   'auth.checkUsernameBody': 'Please wait for username validation to complete.',
   'auth.enterCode': 'Enter your code',

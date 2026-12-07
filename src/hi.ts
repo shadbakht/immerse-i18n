@@ -285,6 +285,8 @@ export const hi: LocaleTable = {
   'auth.invalidUsernameBody': "उपयोगकर्ता नाम 3–20 अक्षरों का हो: केवल अक्षर, अंक और अंडरस्कोर।",
   'auth.usernameTaken': "उपयोगकर्ता नाम लिया जा चुका है",
   'auth.usernameTakenBody': "कृपया कोई दूसरा उपयोगकर्ता नाम चुनें।",
+  'auth.emailExists': "खाता पहले से मौजूद है",
+  'auth.emailExistsBody': "इस ईमेल का खाता पहले से है। इसके बजाय \"लॉग इन\" पर टैप करें। अगर आपने इसे Google या Apple से बनाया था, तो वही बटन इस्तेमाल करें।",
   'auth.checkUsername': "उपयोगकर्ता नाम जाँचें",
   'auth.checkUsernameBody': "कृपया उपयोगकर्ता नाम की जाँच पूरी होने तक प्रतीक्षा करें।",
   'auth.enterCode': "अपना कोड दर्ज करें",
